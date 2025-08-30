@@ -1,0 +1,19 @@
+{
+  "format_version": "1.1",
+  "package_name": "gn/gn/windows-amd64",
+  "version_file": ".versions/gn.exe.cipd_version",
+  "install_mode": "copy",
+  "actual_install_mode": "copy",
+  "files": [
+    {
+      "name": "gn.exe",
+      "size": 2409984,
+      "hash": "f8wPfjbzAQaZaTg34W5CePNp1SFl7eyVpptmkQ9axqsC"
+    },
+    {
+      "name": ".versions/gn.exe.cipd_version",
+      "size": 108,
+      "hash": "k3KhSo4r_mS425PXUkauWaQ7MLyZsGVG3ZU52lVqr3AC"
+    }
+  ]
+}

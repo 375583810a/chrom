@@ -1,0 +1,18 @@
+{
+  "format_version": "1.1",
+  "package_name": "infra/tools/luci/swarming/windows-amd64",
+  "version_file": ".versions/swarming.exe.cipd_version",
+  "actual_install_mode": "copy",
+  "files": [
+    {
+      "name": "swarming.exe",
+      "size": 26288640,
+      "hash": "z7pZ2Hp5C104ULAaPbeJp_ixwzPtND8bMuXJ75uusBkC"
+    },
+    {
+      "name": ".versions/swarming.exe.cipd_version",
+      "size": 128,
+      "hash": "H69GVE4sETxralEtP-THDFSvZMJqt3aJR-0VK7BTTqQC"
+    }
+  ]
+}
